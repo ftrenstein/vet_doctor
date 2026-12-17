@@ -1,4 +1,5 @@
 import { AboutSection } from "@/components/landing/about-section";
+import { AreasSection } from "@/components/landing/areas-section";
 import { BookingFormSection } from "@/components/landing/booking-form-section";
 import { ContactsSection } from "@/components/landing/contacts-section";
 import { FinalCtaSection } from "@/components/landing/final-cta-section";
@@ -30,6 +31,7 @@ export function SeoCityPage({ city }: SeoCityPageProps) {
                 <ProcessSection />
                 <BookingFormSection />
                 <ReviewsSection />
+                <AreasSection />
                 <ContactsSection />
             </main>
             <StickyBookingButton />
