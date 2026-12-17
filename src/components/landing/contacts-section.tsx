@@ -16,8 +16,8 @@ export function ContactsSection() {
                         Быстрее всего отвечаю в мессенджерах. Для срочных случаев лучше звонок.
                     </p>
                     <ContactButtons
+                        maxHref={contact.maxHref}
                         whatsappHref={contact.whatsappHref}
-                        telegramHref={contact.telegramHref}
                         phoneHref={contact.phoneHref}
                         phoneLabel="Позвонить сейчас"
                     />

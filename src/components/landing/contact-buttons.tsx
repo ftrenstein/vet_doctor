@@ -1,12 +1,12 @@
-import { MessageCircle, Phone, Send } from "lucide-react";
+import { MessageCircle, Phone } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 interface ContactButtonsProps {
     phoneHref: string;
+    maxHref: string;
     whatsappHref: string;
-    telegramHref: string;
     phoneLabel?: string;
     className?: string;
     large?: boolean;
@@ -14,8 +14,8 @@ interface ContactButtonsProps {
 
 export function ContactButtons({
     phoneHref,
+    maxHref,
     whatsappHref,
-    telegramHref,
     phoneLabel = "Позвонить",
     className,
     large = true,
@@ -24,16 +24,16 @@ export function ContactButtons({
 
     return (
         <div className={cn("grid gap-3 sm:flex sm:flex-wrap", className)}>
+            <Button asChild variant="max" size={size}>
+                <a href={maxHref} target="_blank" rel="noreferrer">
+                    <MessageCircle className="mr-2 size-5" />
+                    Написать в MAX
+                </a>
+            </Button>
             <Button asChild variant="whatsapp" size={size}>
                 <a href={whatsappHref} target="_blank" rel="noreferrer">
                     <MessageCircle className="mr-2 size-5" />
                     Написать в WhatsApp
-                </a>
-            </Button>
-            <Button asChild variant="telegram" size={size}>
-                <a href={telegramHref} target="_blank" rel="noreferrer">
-                    <Send className="mr-2 size-5" />
-                    Telegram
                 </a>
             </Button>
             <Button asChild variant="soft" size={size}>

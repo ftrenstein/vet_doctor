@@ -10,13 +10,13 @@ export function FinalCtaSection() {
                     Нужна помощь питомцу прямо сейчас?
                 </h2>
                 <p className="text-base text-white/85 sm:text-lg">
-                    Напишите в WhatsApp или Telegram. Отвечаю быстро и по делу.
+                    Напишите в MAX или WhatsApp. Отвечаю быстро и по делу.
                 </p>
 
                 <div className="flex justify-center">
                     <ContactButtons
+                        maxHref={contact.maxHref}
                         whatsappHref={contact.whatsappHref}
-                        telegramHref={contact.telegramHref}
                         phoneHref={contact.phoneHref}
                         className="w-full max-w-3xl"
                     />

@@ -25,8 +25,8 @@ export function CityHeroSection({ city }: CityHeroSectionProps) {
                         {city.intro}
                     </p>
                     <ContactButtons
+                        maxHref={contact.maxHref}
                         whatsappHref={contact.whatsappHref}
-                        telegramHref={contact.telegramHref}
                         phoneHref={contact.phoneHref}
                     />
                 </div>

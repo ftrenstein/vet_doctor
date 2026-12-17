@@ -1,8 +1,8 @@
 export const contact = {
     phone: "8 (903) 729-81-33",
     phoneHref: "tel:+79037298133",
+    maxHref: "https://max.ru/u/f9LHodD0cOIWMMExOuDMjA3lvzjDke__9R9fROthC3qB1ZDv-qnqqmCT-vs",
     whatsappHref: "https://wa.me/79037298133",
-    telegramHref: "https://t.me/+79037298133",
     email: "pilatera@mail.ru",
     location: "Выезд по Москве и МО",
 };
@@ -106,7 +106,7 @@ export const pricing = [
 ];
 
 export const steps = [
-    "Пишите в WhatsApp или Telegram",
+    "Пишите в MAX или WhatsApp",
     "Коротко описываете симптомы",
     "Согласуем удобное время",
     "Провожу осмотр и назначаю лечение",

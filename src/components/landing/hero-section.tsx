@@ -18,8 +18,8 @@ export function HeroSection() {
                     </p>
 
                     <ContactButtons
+                        maxHref={contact.maxHref}
                         whatsappHref={contact.whatsappHref}
-                        telegramHref={contact.telegramHref}
                         phoneHref={contact.phoneHref}
                     />
                 </div>

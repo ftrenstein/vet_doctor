@@ -10,8 +10,8 @@ const buttonVariants = cva(
         variants: {
             variant: {
                 default: "bg-[#3f6653] text-white hover:opacity-90",
+                max: "bg-[#8F3FFF] text-white hover:brightness-95",
                 whatsapp: "bg-[#25D366] text-white hover:brightness-95",
-                telegram: "bg-[#0088cc] text-white hover:brightness-95",
                 outline:
                     "border border-[#3f6653]/25 bg-white text-[#1f2a24] hover:border-[#3f6653]",
                 soft: "bg-[#c1edd3] text-[#1d4533] hover:bg-[#addfbe]",

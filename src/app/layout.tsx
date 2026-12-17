@@ -75,8 +75,8 @@ const schemaOrg = {
         { "@type": "Offer", name: "Выезд на дом", price: "1200", priceCurrency: "RUB" },
     ],
     sameAs: [
+        "https://max.ru/u/f9LHodD0cOIWMMExOuDMjA3lvzjDke__9R9fROthC3qB1ZDv-qnqqmCT-vs",
         "https://wa.me/79037298133",
-        "https://t.me/+79037298133",
     ],
 };
 
